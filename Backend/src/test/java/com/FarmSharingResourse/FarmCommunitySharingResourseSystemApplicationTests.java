@@ -1,10 +1,10 @@
-package com.web;
+package com.FarmSharingResourse;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class SpringBootWebApplicationTests {
+class FarmCommunitySharingResourseSystemApplicationTests {
 
 	@Test
 	void contextLoads() {
